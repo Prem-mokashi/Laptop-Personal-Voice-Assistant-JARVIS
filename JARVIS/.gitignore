@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Configuration files with sensitive data
+config.py
+*.env
+
+# Recordings and generated files
+Recorded/
+Maps/
+QrCodes/
+*.mp4
+*.wav
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
